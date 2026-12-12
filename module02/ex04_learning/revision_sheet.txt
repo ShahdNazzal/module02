@@ -1,0 +1,21 @@
+FRACTIONS
+WHAT IS A FRACTION?
+A fraction is a way to say "a part of something". We cut something into equal parts, and we take some of them.
+- The number at the BOTTOM tells how many equal parts there are in total.
+- The number on TOP tells how many parts we take.
+Example: 3/8 means "cut into 8 equal parts and take 3".
+
+AN EVERYDAY EXAMPLE
+A pizza is cut into 8 equal slices. You eat 3 slices.
+- You ate 3/8 of the pizza.
+- 5 slices are left, so 5/8 of the pizza is left.
+- 3/8 + 5/8 = 8/8 = the whole pizza!
+Another one: half a pizza is 1/2, and it is the same as 4 slices out of 8 (4/8) or 2 slices out of 4 (2/4). Different numbers, same amount: we say the fractions are equivalent.
+
+REMEMBER
+- The bottom number = how many equal parts. The top number = how many we take.
+- The parts must be EQUAL, or it is not a fraction.
+- More parts at the bottom means smaller pieces (1/8 of a pizza is smaller than 1/4).
+- To compare two fractions, cut both into the same size of pieces (same bottom number), then count the pieces.
+- 1/2 = 2/4 = 4/8: same amount, written differently.
+- To add fractions with the same bottom number, add the tops and keep the bottom: 1/4 + 2/4 = 3/4.

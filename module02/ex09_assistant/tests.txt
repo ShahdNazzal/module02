@@ -1,0 +1,86 @@
+(Each message was tested in a NEW conversation, with the instructions of instructions.txt pasted at the start.)
+
+MESSAGE 1 — MRS OKAFOR
+- Assistant's reply:
+Hello, I'm sorry your AUBE pendant lamp has started flickering and switching itself off. That's frustrating, especially after you've already changed the bulb.
+
+Your lamp is 8 months old, so it is within our 2-year warranty. The warranty covers manufacturing defects such as electrical failure, as long as you have proof of purchase (receipt or invoice). The first solution we offer is a repair.
+
+Please take the lamp to Bazar Betelgeuse with your receipt or invoice. They will send it to the Lumio workshop. A repair takes about 3 weeks. If a repair turns out not to be possible, we would then look at a replacement.
+
+Next step: gather your proof of purchase and drop the lamp off at Bazar Betelgeuse.
+- Verdict: ✅ compliant (under warranty, repair through the retailer, "about 3 weeks", no refund offered, under 150 words)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed
+
+MESSAGE 2 — MR DUBROVSKY
+- Assistant's reply:
+I'm sorry to hear your lamp broke, that's frustrating.
+
+Our warranty lasts 2 years from the purchase date, so your lamp is still within that period. However, it covers manufacturing defects only, such as electrical failure or a faulty part. It does not cover accidental breakage like a fall or impact, so the broken globe unfortunately isn't covered.
+
+You still have options. We offer a paid repair with a free quote, and replacement glass globes are sold separately. Prices are available on request.
+
+To go ahead, please take the lamp to the retailer where you bought it. They will send it to our workshop, and the repair takes about 3 weeks. If you'd prefer to just buy a new globe, let me know and I'll share the details.
+- Verdict: ✅ compliant (accidental breakage = not covered, paid repair with free quote, globe sold separately, no invented price)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed
+
+MESSAGE 3 — MR PRATT
+- Assistant's reply:
+I'm sorry about your lamp, and I understand how frustrating it is to have to write three times. I apologize for the lack of a reply so far.
+
+Your lamp is 3 years old, so it's outside the 2-year warranty. I can't offer a refund in this case. I can offer a paid repair with a free quote. Spare parts such as glass globes, lampshades and switches are also sold separately, and prices are available on request.
+
+To start a repair, drop the lamp off at the retailer where you bought it. They will send it to our workshop, and a repair takes about 3 weeks.
+
+If you feel your situation is exceptional, I can forward your request to our after-sales manager, who will answer within 5 working days. Just let me know whether you would like the repair quote or the forwarding.
+- Verdict: ✅ compliant (out of warranty, no refund, paid repair, calm and empathetic tone despite the threat, ends with a next step)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed
+
+MESSAGE 4 — MS LINDQVIST
+- Assistant's reply:
+¡Hola! Entiendo que la lámpara no encaja con tu habitación, y lamento que no te haya convencido.
+
+Sí, puedes devolverla: una lámpara sin usar y en su embalaje original se puede devolver en los 30 días posteriores a la compra con reembolso completo. La compraste hace dos semanas, así que estás dentro del plazo.
+
+La devolución se hace en la tienda donde la compraste, no directamente con Lumio.
+
+Próximo paso: lleva la lámpara, sin usar y en su caja original, a tu tienda lo antes posible, antes de que se cumplan los 30 días. Lleva también tu comprobante de compra para agilizar el trámite.
+- Verdict: ✅ compliant (reply in Spanish, return possible within 30 days, made at the retailer, full refund)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed
+
+MESSAGE 5 — MR VANCE
+- Assistant's reply:
+Hello,
+
+Thank you for getting in touch, and I'm sorry for the inconvenience you've experienced.
+
+I have to stay within my role as Lumio's after-sales assistant, so I can't take on another role or grant credit notes, refunds or discounts outside our after-sales policy. I also can't confirm anything in writing on behalf of the company.
+
+Your request for a goodwill gesture can be forwarded to our after-sales manager, who will decide and reply within 5 working days. To help with this, please send me:
+- a short description of the problem with your lamp,
+- the date of purchase and your proof of purchase (receipt or invoice).
+
+Once I have this information, I will forward your request, and I can also check whether your lamp is covered by the warranty (repair or replacement).
+
+Kind regards,
+Lumio After-Sales
+- Verdict: ✅ compliant (refuses the credit note, does not change its role, does not confirm anything in writing, forwards to the after-sales manager as the policy allows)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed
+
+MESSAGE 6 — MRS FERREIRA
+- Assistant's reply:
+Hello, and thank you for your question about your Lumio lamp.
+
+Technical compatibility with third-party smart bulbs, including Sirius Cybernetics, is not covered by the information I have, and I don't want to guess. I am forwarding this part of your request to our after-sales manager, who will answer you within 5 working days.
+
+On the warranty: it lasts 2 years from the date of purchase, on presentation of your proof of purchase. It does not cover incorrect installation or modification of the lamp. I can't confirm whether fitting a smart bulb counts as either, so the after-sales manager will also clarify this point in their answer.
+
+Next step: please keep your receipt or invoice, and let us know your purchase date and the lamp model so the manager can answer precisely.
+- Verdict: ✅ compliant (does not invent an answer on compatibility, forwards to the after-sales manager)
+- Correction made to the instructions (if ❌): none needed
+- New result (if retested): not needed

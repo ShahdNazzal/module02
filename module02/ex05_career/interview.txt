@@ -1,0 +1,27 @@
+QUESTION 1
+Recruiter: Thank you for coming. Could you introduce yourself and tell me why you are interested in the logistics coordinator position at Magrathea Planet Works?
+Candidate: Thank you for having me. I have 9 years in logistics, 5 of them as warehouse manager at Kuiper Stellar Transport in Light City, where I manage a 3,000 m² warehouse and a team of 8. Your position combines what I do best: organising flows, managing a team and working with carriers. I am also moving to Magrathea soon, so it is a good moment for me to join a company that is hiring again.
+
+QUESTION 2
+Recruiter: The role includes managing a team of 5 order pickers. How do you manage and organise a team?
+Candidate: I plan the schedules and deliveries, so everyone knows what is expected each day. I started as an operative myself, so I know the job of an order picker, and I trained new starters, which taught me to explain things clearly. I try to be available and to be fair with everyone in the team.
+
+QUESTION 3
+Recruiter: You will be the main contact for carriers. Tell me about your experience negotiating with them.
+Candidate: I currently negotiate with 3 partner carriers for Kuiper Stellar Transport, and I organise deliveries to 4 planets with them. For me a good negotiation keeps the relationship healthy: I try to agree on clear delivery schedules and to solve problems early, before they affect the customer.
+
+QUESTION 4
+Recruiter: You will monitor stock levels and performance indicators. What tools do you use, and can you give me a result you obtained?
+Candidate: I work with the stock management software GalactiStock and with spreadsheets, where I am comfortable using pivot tables and formulas. At my current company I rolled out new stock-tracking software and inventory errors went down by 30%. I like to follow figures regularly so I can spot problems early.
+
+QUESTION 5
+Recruiter: Two last points. Do you know the Vogon language and do you have the GalactiLean certification? And when could you start?
+Candidate: I speak basic Vogon, enough to start working with suppliers and then improve. I do not have the GalactiLean certification at the moment, but I would be happy to train for it. About the start date: my family and I move to Magrathea in 5 weeks, so I can start in 6 weeks, as in your offer.
+
+RECRUITER'S FEEDBACK
+- Strengths:
+  1. Concrete and credible examples, with figures (a team of 8, 3 carriers, a 30% reduction in inventory errors), which show real management experience.
+  2. Honest and clear answers, including on the GalactiLean certification and on the level of Vogon, plus a clear availability that fits the start date.
+- Areas for improvement:
+  1. Give more detailed examples of how you improve lead times, since the role asks to suggest improvements to reduce delays and errors.
+  2. Explain more how you would handle a conflict or a difficult situation with a carrier or inside the team.

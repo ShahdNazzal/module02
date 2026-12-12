@@ -1,0 +1,53 @@
+1. SPENDING BY CATEGORY
+(Source: statements.csv, spending only, salaries excluded. Total spending over 3 months = 11,022.35 €.)
+| Category          | 3 months ago | 2 months ago | Last month | Total     |
+|-------------------|--------------|--------------|------------|-----------|
+| Housing           | 2,205.40     | 2,212.10     | 2,198.60   | 6,616.10  |
+| Food (groceries)  | 570.95       | 847.60       | 578.60     | 1,997.15  |
+| Transport         | 164.40       | 208.80       | 164.40     | 537.60    |
+| Children / school | 0.00         | 240.00       | 197.60     | 437.60    |
+| Insurance         | 134.00       | 134.00       | 134.00     | 402.00    |
+| Leisure           | 91.00        | 147.90       | 45.00      | 283.90    |
+| Restaurants       | 186.00       | 0.00         | 72.00      | 258.00    |
+| Telecom           | 85.00        | 85.00        | 85.00      | 255.00    |
+| Subscriptions     | 35.97        | 35.97        | 68.96      | 140.90    |
+| Moving            | 0.00         | 0.00         | 54.90      | 54.90     |
+| Health            | 23.80        | 0.00         | 15.40      | 39.20     |
+| Total             | 3,496.52     | 3,911.37     | 3,614.46   | 11,022.35 |
+
+2. ANOMALIES
+| Date                  | Label                                                | Amount (€)    | Problem                                                                                                                   |
+|-----------------------|------------------------------------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------|
+| 2 months ago, day 14  | CARD HYPERION SUPERMARKET                            | 132.40        | Charged twice the same day for the same amount (double debit). To be refunded.                                            |
+| Every month, day 12   | DD STREAMGALAXY (x2)                                 | 12.99         | Two StreamGalaxy direct debits each month: double subscription (the extra one costs 12.99 x 3 = 38.97 over the 3 months). |
+| Last month, day 12    | DD STREAMGALAXY                                      | 15.99         | Price rise 12.99 -> 15.99 (+3.00 per month) on one of the two subscriptions, not announced.                               |
+| Every month, days 7-8 | VOGON INSURANCE HOME + TOWEL INSURANCE HOME CONTENTS | 42.00 + 38.00 | Two home insurance policies at the same time (double cover).                                                              |
+| Last month, day 14    | DD GALACTIC PRIME MONTHLY SUBSCRIPTION               | 29.99         | New subscription that first appears last month (not in the 2 previous months).                                            |
+
+3. SAVINGS
+| Saving                                                                         | Calculation | Gain over a year (€) |
+|--------------------------------------------------------------------------------|-------------|----------------------|
+| Cancel the second StreamGalaxy subscription (keep the 15.99 one)               | 12.99 x 12  | 155.88               |
+| Cancel one of the two home insurances (cancel Towel Home Contents, keep Vogon) | 38.00 x 12  | 456.00               |
+| Cancel Galactic Prime (new, not needed)                                        | 29.99 x 12  | 359.88               |
+| Total                                                                          |             | 971.76               |
+Note (one-off, not counted above): ask Hyperion Supermarket to refund the double debit of 132.40 €.
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item                             | Monthly amount (€) | Comment                                                                                                                                          |
+|----------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
+| Rent                             | 1,650.00           | New rent including charges                                                                                                                       |
+| Electricity                      | 95.37              | Average of the 3 months (95.40 / 102.10 / 88.60)                                                                                                 |
+| Home insurance                   | 42.00              | One policy only (Vogon); the duplicate Towel policy is cancelled                                                                                 |
+| Car insurance                    | 54.00              | Towel Insurance Spacecar, unchanged                                                                                                              |
+| Telecom (broadband + plan X2)    | 85.00              | 35 + 50, unchanged                                                                                                                               |
+| Groceries (supermarket + market) | 621.58             | 3-month average without the double debit of 132.40                                                                                               |
+| Fuel                             | 83.20              | Average of the 3 months (249.60 / 3)                                                                                                             |
+| StreamGalaxy (one subscription)  | 15.99              | Second subscription cancelled; current price kept                                                                                                |
+| Babel Music Family               | 9.99               | Unchanged                                                                                                                                        |
+| Children / school                | 145.87             | 3-month average (holiday club, supplies, canteen); to adjust with the new school                                                                 |
+| Leisure and restaurants          | 135.63             | 3-month average without the Light City gym                                                                                                       |
+| Health (pharmacy)                | 13.07              | 3-month average                                                                                                                                  |
+| Total                            | 2,951.70           | Income is 6,000 today (2,600 + 3,400); the 2,600 salary at Kuiper Stellar Transport stops with the move, so the partner needs a job on Magrathea |
+Removed (Light City only): parking 60.00, transport pass 96.00, Zaphod Fitness Club 45.00, Galactic Prime 29.99, 2nd StreamGalaxy 12.99, Towel home insurance 38.00
+Average monthly spending today (3 months): 3,674.12 €.
